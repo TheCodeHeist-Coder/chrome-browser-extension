@@ -28,7 +28,8 @@
     ],
     "permissions": [
         "sidePanel",
-        "scripting"
+        "scripting",
+        "contextMenus"
     ],
     "host_permissions": [
         "http://*/*",
