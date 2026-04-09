@@ -9,8 +9,22 @@
         "default_path": "index.html"
     },
     "background": {
-       "service_worker": "background.js"
+        "service_worker": "background.js"
     },
-    "permissions": ["sidePanel"],
-    "host_permissions": ["http://*/*", "https://*/*"]
+    "commands": {
+        "open_side_panel": {
+            "suggested_key": {
+                "default": "Ctrl+Shift+O",
+                "mac": "Command+Shift+O"
+            },
+            "description": "Opens the Side Panel"
+        }
+    },
+    "permissions": [
+        "sidePanel"
+    ],
+    "host_permissions": [
+        "http://*/*",
+        "https://*/*"
+    ]
 }
