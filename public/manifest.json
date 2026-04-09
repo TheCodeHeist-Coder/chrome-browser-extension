@@ -20,8 +20,15 @@
             "description": "Opens the Side Panel"
         }
     },
+    "content_scripts": [
+        {
+            "matches":  ["https://www.handmadesoftware.dev/"],
+            "js": ["content.js"]
+        }
+    ],
     "permissions": [
-        "sidePanel"
+        "sidePanel",
+        "scripting"
     ],
     "host_permissions": [
         "http://*/*",
